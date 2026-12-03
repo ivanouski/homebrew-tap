@@ -6,9 +6,9 @@ class Istoria < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ivanouski/homebrew-tap/releases/download/istoria-0.46.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "db440566b6557f22d01321ab54156a1fe02e12a5317fd574a374e08168559a56"
-    sha256 cellar: :any,                 x86_64_linux: "3d2799a6504833dcc21441937cb1cb7cbbde37e77d87715013d8480c63581549"
+    root_url "https://github.com/ivanouski/homebrew-tap/releases/download/istoria-0.46.2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "9434412c24b0b86700ed33b465261a0bc4b23be65eeb551c1a184d5ce31b1199"
+    sha256 cellar: :any,                 x86_64_linux: "a168423ee73d0a51f462b7be81b4950733e1fa49ca9ceb7592e9947919c38ab0"
   end
 
   depends_on "rust" => :build
