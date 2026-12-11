@@ -6,9 +6,9 @@ class Sndbx < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ivanouski/homebrew-tap/releases/download/sndbx-0.47.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "a273eee00928d27a3dbcf7835f70177554785a592cf8e7f7e907263b8db9d9fb"
-    sha256 cellar: :any,                 x86_64_linux: "643f62328c6a54866c9c55f5a5b7c60a6a201ee3c7a2be64d7f5d02c5806054d"
+    root_url "https://github.com/ivanouski/homebrew-tap/releases/download/sndbx-0.49.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "7d048ccd4820412b36c6d0cc915ee7b4419006faac2da16505bb11e305499020"
+    sha256 cellar: :any,                 x86_64_linux: "fe6ba29f51f47e4ec90a71260d3e659759720e7e69ac4a4274c409902c53f5a1"
   end
 
   depends_on "rust" => :build
