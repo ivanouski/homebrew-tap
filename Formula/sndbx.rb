@@ -1,8 +1,8 @@
 class Sndbx < Formula
   desc "Small wrapper around docker run for running coding agents in a sandbox"
   homepage "https://github.com/ivanouski/sndbx/"
-  url "https://github.com/ivanouski/sndbx/archive/refs/tags/v0.47.0.tar.gz"
-  sha256 "5d5dcb81fad59d2f074b6922024b158ccee89ae4679d7607d38d3a99eaefe60d"
+  url "https://github.com/ivanouski/sndbx/archive/refs/tags/v0.49.0.tar.gz"
+  sha256 "0b9094c2c9d263360061935d31861031e9e758c43ccf2361af5225bb518087cf"
   license "MIT"
 
   bottle do
