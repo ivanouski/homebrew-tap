@@ -1,8 +1,8 @@
 class Istoria < Formula
   desc "Bash history finder that forgives typos"
   homepage "https://github.com/ivanouski/istoria/"
-  url "https://github.com/ivanouski/istoria/archive/refs/tags/v0.46.2.tar.gz"
-  sha256 "0ebf7091f40a2b2e3c92353658534e368b68339cadffc31369f94a48a805b291"
+  url "https://github.com/ivanouski/istoria/archive/refs/tags/v0.47.0.tar.gz"
+  sha256 "58ae85ce85625f63f3c7d50f5793397a6d7acf252b572f9bcc5679003a3d4a62"
   license "MIT"
 
   bottle do
